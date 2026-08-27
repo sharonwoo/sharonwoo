@@ -4,7 +4,7 @@
 
 [![walking da talk](saa-168.png)](https://www.credly.com/badges/99f61cd2-0602-4343-b407-f1384521147c/public_url)
 
-💬 Ask me about k8s cluster migration OTL
+💬 YEAH I PUSH TO MAIN SOMETIMES SIGH
 
 <!--
 **sharonwoo/sharonwoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
