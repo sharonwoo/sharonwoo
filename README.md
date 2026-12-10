@@ -2,7 +2,7 @@
 
 🌱 [homelab](https://homelab.satki.org) running Proxmox/k3s with Immich, Jellyfin, Adguard Home, Syncthing, Copyparty, Prometheus, Grafana exposed through Tailscale Operator; all SSD NAS running TrueNAS Scale Fangtooth
 
-[![walking da talk](saa-168.png)](https://www.credly.com/badges/99f61cd2-0602-4343-b407-f1384521147c/public_url)
+-- [![walking da talk]
 
 💬 YEAH I PUSH TO MAIN SOMETIMES SIGH
 
