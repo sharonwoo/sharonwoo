@@ -1,6 +1,6 @@
 ⚡ Fun fact: My favourite color is black, like a good imperial stout
 
-🌱 [homelab](https://homelab.satki.org) running Proxmox/k3s with Immich, Jellyfin, Adguard Home, Syncthing, Copyparty, Prometheus, Grafana exposed through Tailscale Operator; all SSD NAS running TrueNAS Scale Fangtooth
+🌱 [homelab](https://homelab.satki.org) running Proxmox/k3s with Immich, Jellyfin, Adguard Home, Syncthing, Copyparty, Prometheus, Grafana exposed through Tailscale; all SSD NAS running TrueNAS Scale Fangtooth
 
 💬 YEAH I PUSH TO MAIN SOMETIMES SIGH
 
